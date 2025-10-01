@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almanet Admin-page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="frosted-card">
+            <h1 >Welcome to Almanet Data-Base</h1>
+            <form id="alumniForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="text" id="year" placeholder="Year" required>
+                <input type="text" id="company" placeholder="Company" required>
+                <input type="text" id="role" placeholder="Role" required>
+                <input type="text" id="location" placeholder="Location" required>
+                <input type="email" id="email" placeholder="Email" required>
+
+                <button type="submit">Add Alumni</button>
+            </form>
+            <button id="showAlumniBtn" class="show-btn">Show Alumni</button>
+        </div>
+
+        <div id="alumniList" class="alumni-list"></div>
+    </div>
+    
+   
+
+
+
+    <script src="admin.js"></script>
+</body>
+</html>

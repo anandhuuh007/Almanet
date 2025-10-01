@@ -1,0 +1,207 @@
+/* Global dark background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Frosted glass card */
+.frosted-card {
+    background: rgb(255 255 255 / 5%);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 20px rgb(255 97 0 / 54%);
+    animation: cardAppear 0.6s ease forwards;
+}
+
+.frosted-card h1 {
+    margin-bottom: 20px;
+}
+
+/* Form styling */
+.frosted-card input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.frosted-card button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6f61;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.frosted-card button:hover {
+    background-color: #ff4a3d;
+}
+
+/* Show Alumni button */
+.show-btn {
+    background-color: #1e90ff;
+    margin-top: 15px;
+}
+
+.show-btn:hover {
+    background-color: #0f70d0;
+}
+
+/* Alumni list styling */
+.alumni-list {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Each alumni card */
+.alumni-card {
+    background: linear-gradient(135deg, #ff6f61, #ffb347);
+    padding: 15px;
+    border-radius: 12px;
+    width: 200px;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    
+}
+
+.alumni-card p {
+    margin: 5px 0;
+}
+/* Small delete button inside alumni card */
+.alumni-card .delete-btn {
+    background-color: #ff4a3d; /* small red */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 3px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    float: right; 
+    margin-top: 5px; 
+}
+
+.alumni-card .delete-btn:hover {
+    background-color: #ff1f00; 
+}
+/* Pop-up animation for alumni cards */
+@keyframes popup {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.alumni-card {
+    background: linear-gradient(135deg, #ff6f61, #ffb347);
+    padding: 15px;
+    border-radius: 12px;
+    width: 200px;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    animation: popup 0.4s ease forwards; /* add animation */
+}
+/* Main frosted card pop-up animation */
+@keyframes cardAppear {
+    0% {
+        transform: scale(0.7) translateY(-20px);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.05) translateY(10px);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) translateY(0);
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* stack frosted card on top, alumni list below */
+    align-items: center;    /* keep everything centered */
+    gap: 20px;              /* space between card and alumni list */
+}
+
+.alumni-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* exactly 5 per row */
+    gap: 20px;
+    max-width: 1200px; /* 5 cards × width + gap */
+    width: 100%;
+    justify-items: center; /* center cards in each grid cell */
+}
+/* Remove focus outline from everything by default */
+*:focus {
+    outline: none;
+}
+.alumni-card {
+    background: linear-gradient(135deg, #ff6f61, #ffb347);
+    padding: 15px;
+    border-radius: 12px;
+    width: 200px; /* fixed width for card */
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    animation: popup 0.4s ease forwards;
+
+    word-break: break-word;      /* wrap long text */
+    min-width: 0;                /* allow shrinking */
+}
+
+.alumni-card p {
+    margin: 5px 0;
+    overflow-wrap: anywhere;  
+    color: rgb(132, 19, 117); 
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif  /* wrap anywhere if needed */
+}
+.alumni-card p strong {
+    color: rgb(54, 49, 49); /* heading/label text */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+/* Small invite button inside alumni card (left side) */
+.alumni-card .invite-btn {
+    background-color: #0f70d0; /* blue button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 3px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    float: left; 
+    margin-top: 5px; 
+}
+
+.alumni-card .invite-btn:hover {
+    background-color: #058008c2; 
+}
+
+
+
+

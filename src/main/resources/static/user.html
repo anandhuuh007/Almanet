@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almanet</title>
+  <link rel="stylesheet" href="user.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="page-title">ALMANET</h1>
+
+    <!-- Search Filters -->
+    <div class="filters">
+      <input type="text" id="nameSearch" placeholder="Search by name..." />
+      <select id="yearFilter">
+        <option value="">All Years</option>
+        <option value="2020">2020</option>
+        <option value="2021">2021</option>
+        <option value="2022">2022</option>
+        <option value="2023">2023</option>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+        <option value="2026">2026</option>
+        <option value="2027">2027</option>
+        <option value="2028">2028</option>
+      </select>
+      <input type="text" id="companySearch" placeholder="Search by company..." />
+    </div>
+
+    <!-- Alumni List -->
+    <div id="alumniList" class="alumni-list"></div>
+  </div>
+
+  <script src="user.js"></script>
+</body>
+</html>
